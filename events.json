@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-11-26T17:41:36.981Z",
-  "totalEvents": 48,
+  "scrapedAt": "2026-11-30T20:07:34.900Z",
+  "totalEvents": 51,
   "events": [
     {
       "name": "Calendar",
@@ -21,6 +21,33 @@
       "url": "https://events.moodys.com/credit-themes"
     },
     {
+      "name": "Vietnam’s strong operating environment drives recent rating upgrades",
+      "type": "Webinar\nVietnam’s strong operating environment drives recent",
+      "date": "2 December 2026",
+      "time": "13:30 IST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/mip31120_vietnamxlob_webinar"
+    },
+    {
+      "name": "Sovereign Credit Today | Vietnam",
+      "type": "Webinar\nSovereign Credit Today | Vietnam\nBehind the upgrade ",
+      "date": "30 November 2026",
+      "time": "13:30 IST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2026_11_mip31116_sct_apac_nov"
+    },
+    {
+      "name": "Credit Trends 2027",
+      "type": "event_seat\n8 In Person Events\nlive_tv\n2 Virtual Events",
+      "date": "2 March 2027",
+      "time": "14:00 - 15:15 CET",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/credit-trends-2027"
+    },
+    {
       "name": "Digital Frontiers 2027",
       "type": "In Person Event\nDigital Frontiers 2027\nThe new credit signal",
       "date": "March 18, 2027",
@@ -36,7 +63,7 @@
       "time": "14:00 GMT",
       "location": "",
       "description": "",
-      "url": "https://events.moodys.com/2026-mie26175-state-of-nations-2027"
+      "url": "https://events.moodys.com/2026-mie26175-state-of-nations-2027/replay"
     },
     {
       "name": "Development Finance Forum",
@@ -57,15 +84,6 @@
       "url": "https://events.moodys.com/2026-mie26323-london-banking-conference/replay"
     },
     {
-      "name": "Asia Credit Markets Replay",
-      "type": "REPLAY\nAsia Credit Markets Replay\nWatch on demand to underst",
-      "date": "",
-      "time": "",
-      "location": "",
-      "description": "What changes when higher rates, AI investment and shifting capital flows become structural rather than temporary? Across Singapore and Hong Kong, the Asia Credit Markets Summit replays examine how these shifts are reshaping funding, resilience and cr",
-      "url": "https://events.moodys.com/acm-replay"
-    },
-    {
       "name": "Outlooks 2027",
       "type": "live_tv\n13 Virtual Events",
       "date": "19 January 2027",
@@ -75,13 +93,22 @@
       "url": "https://events.moodys.com/outlooks-2027"
     },
     {
-      "name": "Inside South and Southeast Asia - Q4",
-      "type": "Webinar\nInside South and Southeast Asia - Q4\nIndia and Indon",
-      "date": "26 November",
-      "time": "13:30 IST",
+      "name": "Asia-Pacific Economic Outlook: The AI Economy",
+      "type": "Webinar\nAsia-Pacific Economic Outlook: The AI Economy\nRegist",
+      "date": "",
+      "time": "",
       "location": "",
       "description": "",
-      "url": "https://events.moodys.com/2026-mip29380-inside-ssea-q4"
+      "url": "https://events.moodys.com/evt-601-odwbn-map28102-2026-apac-outlook-q4"
+    },
+    {
+      "name": "Economics in Focus",
+      "type": "Moodys.com\nMoody's Analytics\nEvent Calendar\nFAQ\nContact us\nE",
+      "date": "AVAILABLE ON TUESDAY, 1 DECEMBER 2026",
+      "time": "",
+      "location": "",
+      "description": "Tune in for Moody’s events across sustainable finance, physical and transition risks. The insight you need to make better decisions.",
+      "url": "https://events.moodys.com/economics-in-focus"
     },
     {
       "name": "ジャパン・コーポレート・クレジット・インサイト2027",
@@ -111,6 +138,15 @@
       "url": "https://events.moodys.com/2026_miu28464_cyber_conference"
     },
     {
+      "name": "AI for Actuarial Systems",
+      "type": "Webinar\nAI for Actuarial Systems\n12PM EST | 9AM PDT | 5PM GM",
+      "date": "December 1, 2026 -",
+      "time": "",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/evt_609_mau31037_ip_ma_ig_global_2026_ai_for_actuarial_teams"
+    },
+    {
       "name": "Corporate Finance",
       "type": "live_tv\nVIRTUAL",
       "date": "",
@@ -121,7 +157,7 @@
     },
     {
       "name": "Credit Market Dynamics",
-      "type": "event_seat\nIN PERSON",
+      "type": "live_tv\nVIRTUAL",
       "date": "",
       "time": "",
       "location": "",
@@ -424,15 +460,6 @@
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/photos/moodys-events-hub-footer-photostream/4qe91npyg1"
-    },
-    {
-      "name": "Confirm cancellation",
-      "type": "",
-      "date": "",
-      "time": "",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/sign-up?on_auth_redirect_to=https://events.moodys.com"
     }
   ]
 }
