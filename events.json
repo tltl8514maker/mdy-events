@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T20:07:34.900Z",
+  "scrapedAt": "2026-12-04T06:54:01.200Z",
   "totalEvents": 51,
   "events": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Vietnam’s strong operating environment drives recent rating upgrades",
-      "type": "Webinar\nVietnam’s strong operating environment drives recent",
+      "type": "Webinar\nREPLAY\nVietnam’s strong operating environment drives",
       "date": "2 December 2026",
       "time": "13:30 IST",
       "location": "",
@@ -31,7 +31,7 @@
     },
     {
       "name": "Sovereign Credit Today | Vietnam",
-      "type": "Webinar\nSovereign Credit Today | Vietnam\nBehind the upgrade ",
+      "type": "Webinar\nREPLAY\nSovereign Credit Today | Vietnam\nBehind the u",
       "date": "30 November 2026",
       "time": "13:30 IST",
       "location": "",
@@ -93,58 +93,58 @@
       "url": "https://events.moodys.com/outlooks-2027"
     },
     {
-      "name": "Asia-Pacific Economic Outlook: The AI Economy",
-      "type": "Webinar\nAsia-Pacific Economic Outlook: The AI Economy\nRegist",
-      "date": "",
+      "name": "Nordic Real Estate 2026 - 10 Year anniversary edition",
+      "type": "In Person Event\nNordic Real Estate 2026 - 10 Year anniversar",
+      "date": "4 December 2026",
       "time": "",
-      "location": "",
+      "location": "Grand Hôtel, Stockholm",
       "description": "",
-      "url": "https://events.moodys.com/evt-601-odwbn-map28102-2026-apac-outlook-q4"
+      "url": "https://events.moodys.com/2026_12_emea_mie26178_miscfg_swedish_real_estate_conf"
     },
     {
-      "name": "Economics in Focus",
-      "type": "Moodys.com\nMoody's Analytics\nEvent Calendar\nFAQ\nContact us\nE",
-      "date": "AVAILABLE ON TUESDAY, 1 DECEMBER 2026",
-      "time": "",
-      "location": "",
-      "description": "Tune in for Moody’s events across sustainable finance, physical and transition risks. The insight you need to make better decisions.",
-      "url": "https://events.moodys.com/economics-in-focus"
+      "name": "RiskFrontier/PortfolioStudio User Forum & Training 2026",
+      "type": "In Person Event\nRiskFrontier/PortfolioStudio User Forum & Tr",
+      "date": "8 December",
+      "time": "8:30 AM - 5:00 PM EST - Wednesday, 9 December",
+      "location": "Moody's NYC Office 7 World Trade Center 20th Fl., New York City",
+      "description": "",
+      "url": "https://events.moodys.com/ta-25924_riskfrontier_portfoliostudio_user_forum_training_nyc"
     },
     {
-      "name": "ジャパン・コーポレート・クレジット・インサイト2027",
-      "type": "translate\narrow_drop_down\nウェビナー\nジャパン・コーポレート・クレジット・インサイト2027\n",
-      "date": "2026年12月1日（火）",
-      "time": "16:00 - 17:00（日本時間）",
+      "name": "Changing State of the US Consumer",
+      "type": "Webinar\nChanging State of the US Consumer\nLooking to 2027: T",
+      "date": "December 8",
+      "time": "13:00 – 14:00 EST",
       "location": "",
       "description": "",
-      "url": "https://events.moodys.com/jp/2026-mip26218-japanese-corporate-credit-insight-2027"
+      "url": "https://events.moodys.com/2026-mcu26455-changing-the-state-of-the-us-consumer"
+    },
+    {
+      "name": "2027 Global Leveraged Finance Outlook",
+      "type": "Webinar\n2027 Global Leveraged Finance Outlook\nNavigating the",
+      "date": "December 9, 2026",
+      "time": "10:00 EST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/miu30800-2027-global-levfin-outlook"
+    },
+    {
+      "name": "Scenario Generator User Group Tokyo 2026",
+      "type": "Home\nEvent Calendar\nCredit Themes\nFAQ\nContact Us\nMOODY'S\nCon",
+      "date": "2026年12月10日 (木)",
+      "time": "1:00 PM - 5:15 PM",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/jp/evt-646-ip-map31117-26-sg-ug-tk"
     },
     {
       "name": "Japan in Focus",
       "type": "Home\nEvent Calendar\nCredit Themes\nFAQ\nContact Us\nMOODY'S\nCon",
-      "date": "2026年12月1日（火）",
-      "time": "16:00 - 17:00（日本時間）",
+      "date": "2026年12月10日 (木)",
+      "time": "1:00 PM - 5:15 PM",
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/japan-in-focus"
-    },
-    {
-      "name": "Cyber Credit Conference",
-      "type": "In Person Event\nCyber Credit Conference\nNew insights in an a",
-      "date": "December 1",
-      "time": "8:30 AM - 2:00 PM",
-      "location": "Moody's Headquarters | 52nd Floor, New York",
-      "description": "",
-      "url": "https://events.moodys.com/2026_miu28464_cyber_conference"
-    },
-    {
-      "name": "AI for Actuarial Systems",
-      "type": "Webinar\nAI for Actuarial Systems\n12PM EST | 9AM PDT | 5PM GM",
-      "date": "December 1, 2026 -",
-      "time": "",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/evt_609_mau31037_ip_ma_ig_global_2026_ai_for_actuarial_teams"
     },
     {
       "name": "Corporate Finance",
@@ -157,7 +157,7 @@
     },
     {
       "name": "Credit Market Dynamics",
-      "type": "live_tv\nVIRTUAL",
+      "type": "event_seat\nIN PERSON",
       "date": "",
       "time": "",
       "location": "",
@@ -229,7 +229,7 @@
     },
     {
       "name": "Structured Finance",
-      "type": "SPONSORSHIP",
+      "type": "live_tv\nVIRTUAL",
       "date": "",
       "time": "",
       "location": "",
