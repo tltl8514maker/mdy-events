@@ -1,10 +1,10 @@
 {
-  "scrapedAt": "2026-12-04T06:54:01.200Z",
-  "totalEvents": 51,
+  "scrapedAt": "2026-12-07T20:41:05.237Z",
+  "totalEvents": 52,
   "events": [
     {
       "name": "Calendar",
-      "type": "SPONSORSHIP",
+      "type": "event_seat\nIN PERSON",
       "date": "",
       "time": "",
       "location": "",
@@ -21,28 +21,19 @@
       "url": "https://events.moodys.com/credit-themes"
     },
     {
-      "name": "Vietnam’s strong operating environment drives recent rating upgrades",
-      "type": "Webinar\nREPLAY\nVietnam’s strong operating environment drives",
-      "date": "2 December 2026",
-      "time": "13:30 IST",
+      "name": "Searah Limited: Behind the first-time Baa1 rating",
+      "type": "Webinar\nSearah Limited: Behind the first-time Baa1 rating\nsc",
+      "date": "9 December 2026",
+      "time": "14:00 IST",
       "location": "",
       "description": "",
-      "url": "https://events.moodys.com/mip31120_vietnamxlob_webinar"
-    },
-    {
-      "name": "Sovereign Credit Today | Vietnam",
-      "type": "Webinar\nREPLAY\nSovereign Credit Today | Vietnam\nBehind the u",
-      "date": "30 November 2026",
-      "time": "13:30 IST",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/2026_11_mip31116_sct_apac_nov"
+      "url": "https://events.moodys.com/2026-mip31157-searahlimited"
     },
     {
       "name": "Credit Trends 2027",
       "type": "event_seat\n8 In Person Events\nlive_tv\n2 Virtual Events",
       "date": "2 March 2027",
-      "time": "14:00 - 15:15 CET",
+      "time": "14:00 - 15:10 CET",
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/credit-trends-2027"
@@ -93,15 +84,6 @@
       "url": "https://events.moodys.com/outlooks-2027"
     },
     {
-      "name": "Nordic Real Estate 2026 - 10 Year anniversary edition",
-      "type": "In Person Event\nNordic Real Estate 2026 - 10 Year anniversar",
-      "date": "4 December 2026",
-      "time": "",
-      "location": "Grand Hôtel, Stockholm",
-      "description": "",
-      "url": "https://events.moodys.com/2026_12_emea_mie26178_miscfg_swedish_real_estate_conf"
-    },
-    {
       "name": "RiskFrontier/PortfolioStudio User Forum & Training 2026",
       "type": "In Person Event\nRiskFrontier/PortfolioStudio User Forum & Tr",
       "date": "8 December",
@@ -147,6 +129,24 @@
       "url": "https://events.moodys.com/japan-in-focus"
     },
     {
+      "name": "The new automotive competitive landscape: China’s rise and the global response",
+      "type": "Webinar\nThe new automotive competitive landscape: China’s ri",
+      "date": "December 10, 2026",
+      "time": "10:00 AM EST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2026-mie26540-global-autos-market-update"
+    },
+    {
+      "name": "Can you trust your bank’s AI?",
+      "type": "Webinar\nCan you trust your bank’s AI?\nA framework for AI gov",
+      "date": "December 10",
+      "time": "12:00 EST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/evt-633_ai_governance"
+    },
+    {
       "name": "Corporate Finance",
       "type": "live_tv\nVIRTUAL",
       "date": "",
@@ -166,7 +166,7 @@
     },
     {
       "name": "Digital Economy",
-      "type": "SPONSORSHIP",
+      "type": "live_tv\nVIRTUAL",
       "date": "",
       "time": "",
       "location": "",
@@ -460,6 +460,15 @@
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/photos/moodys-events-hub-footer-photostream/4qe91npyg1"
+    },
+    {
+      "name": "Confirm cancellation",
+      "type": "",
+      "date": "",
+      "time": "",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/sign-up?on_auth_redirect_to=https://events.moodys.com"
     }
   ]
 }
