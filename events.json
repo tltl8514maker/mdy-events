@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-07T20:41:05.237Z",
-  "totalEvents": 52,
+  "scrapedAt": "2026-12-10T23:55:58.362Z",
+  "totalEvents": 54,
   "events": [
     {
       "name": "Calendar",
@@ -12,17 +12,26 @@
       "url": "https://events.moodys.com/calendar"
     },
     {
-      "name": "Credit Themes",
+      "name": "Credit Research",
       "type": "",
       "date": "",
       "time": "",
       "location": "",
       "description": "",
-      "url": "https://events.moodys.com/credit-themes"
+      "url": "https://events.moodys.com/credit-research"
+    },
+    {
+      "name": "Risk & Analytics",
+      "type": "live_tv\nVIRTUAL",
+      "date": "",
+      "time": "",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/risk-and-analytics"
     },
     {
       "name": "Searah Limited: Behind the first-time Baa1 rating",
-      "type": "Webinar\nSearah Limited: Behind the first-time Baa1 rating\nsc",
+      "type": "Webinar\nREPLAY\nSearah Limited: Behind the first-time Baa1 ra",
       "date": "9 December 2026",
       "time": "14:00 IST",
       "location": "",
@@ -84,35 +93,8 @@
       "url": "https://events.moodys.com/outlooks-2027"
     },
     {
-      "name": "RiskFrontier/PortfolioStudio User Forum & Training 2026",
-      "type": "In Person Event\nRiskFrontier/PortfolioStudio User Forum & Tr",
-      "date": "8 December",
-      "time": "8:30 AM - 5:00 PM EST - Wednesday, 9 December",
-      "location": "Moody's NYC Office 7 World Trade Center 20th Fl., New York City",
-      "description": "",
-      "url": "https://events.moodys.com/ta-25924_riskfrontier_portfoliostudio_user_forum_training_nyc"
-    },
-    {
-      "name": "Changing State of the US Consumer",
-      "type": "Webinar\nChanging State of the US Consumer\nLooking to 2027: T",
-      "date": "December 8",
-      "time": "13:00 – 14:00 EST",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/2026-mcu26455-changing-the-state-of-the-us-consumer"
-    },
-    {
-      "name": "2027 Global Leveraged Finance Outlook",
-      "type": "Webinar\n2027 Global Leveraged Finance Outlook\nNavigating the",
-      "date": "December 9, 2026",
-      "time": "10:00 EST",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/miu30800-2027-global-levfin-outlook"
-    },
-    {
       "name": "Scenario Generator User Group Tokyo 2026",
-      "type": "Home\nEvent Calendar\nCredit Themes\nFAQ\nContact Us\nMOODY'S\nCon",
+      "type": "Home\nEvent Calendar\nCredit Research\nRisk & Analytics\nFAQ\nCon",
       "date": "2026年12月10日 (木)",
       "time": "1:00 PM - 5:15 PM",
       "location": "",
@@ -121,7 +103,7 @@
     },
     {
       "name": "Japan in Focus",
-      "type": "Home\nEvent Calendar\nCredit Themes\nFAQ\nContact Us\nMOODY'S\nCon",
+      "type": "Home\nEvent Calendar\nCredit Research\nRisk & Analytics\nFAQ\nCon",
       "date": "2026年12月10日 (木)",
       "time": "1:00 PM - 5:15 PM",
       "location": "",
@@ -145,6 +127,42 @@
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/evt-633_ai_governance"
+    },
+    {
+      "name": "Swiss Breakfast – Q4 2026",
+      "type": "Webinar\nSwiss Breakfast – Q4 2026\nschedule\nFriday, 11 Decemb",
+      "date": "11 December 2026",
+      "time": "10:00 AM CET",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2026-mie26353-swiss-breakfast-q4"
+    },
+    {
+      "name": "GPS for Property Prices: The Math and Results of Moody’s CREPX",
+      "type": "Virtual Event\nGPS for Property Prices: The Math and Results ",
+      "date": "This on demand webinar will be available starting December 15th at",
+      "time": "",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/evt_644_odwbn_mau31109_26_ma_bg_gps_for_property_prices_the_math_and_results_of_moodys_crepx"
+    },
+    {
+      "name": "Economics in Focus",
+      "type": "Moodys.com\nMoody's Analytics\nEvent Calendar\nFAQ\nContact us\nE",
+      "date": "THIS ON DEMAND WEBINAR WILL BE AVAILABLE STARTING DECEMBER 15TH AT",
+      "time": "",
+      "location": "",
+      "description": "Tune in for Moody’s events across sustainable finance, physical and transition risks. The insight you need to make better decisions.",
+      "url": "https://events.moodys.com/economics-in-focus"
+    },
+    {
+      "name": "2027 Global CLO Outlook",
+      "type": "Webinar\n2027 Global CLO Outlook\nLate-cycle stresses and toug",
+      "date": "January 11, 2027",
+      "time": "11:00 EST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2027-miu29360-global-clo-outlook"
     },
     {
       "name": "Corporate Finance",
