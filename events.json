@@ -1,10 +1,10 @@
 {
-  "scrapedAt": "2026-12-10T23:55:58.362Z",
-  "totalEvents": 54,
+  "scrapedAt": "2026-12-15T03:22:53.632Z",
+  "totalEvents": 50,
   "events": [
     {
       "name": "Calendar",
-      "type": "event_seat\nIN PERSON",
+      "type": "live_tv\nVIRTUAL",
       "date": "",
       "time": "",
       "location": "",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Risk & Analytics",
-      "type": "live_tv\nVIRTUAL",
+      "type": "event_seat\nIN PERSON",
       "date": "",
       "time": "",
       "location": "",
@@ -30,19 +30,10 @@
       "url": "https://events.moodys.com/risk-and-analytics"
     },
     {
-      "name": "Searah Limited: Behind the first-time Baa1 rating",
-      "type": "Webinar\nREPLAY\nSearah Limited: Behind the first-time Baa1 ra",
-      "date": "9 December 2026",
-      "time": "14:00 IST",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/2026-mip31157-searahlimited"
-    },
-    {
       "name": "Credit Trends 2027",
       "type": "event_seat\n8 In Person Events\nlive_tv\n2 Virtual Events",
       "date": "2 March 2027",
-      "time": "14:00 - 15:10 CET",
+      "time": "13:00 GMT",
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/credit-trends-2027"
@@ -93,51 +84,6 @@
       "url": "https://events.moodys.com/outlooks-2027"
     },
     {
-      "name": "Scenario Generator User Group Tokyo 2026",
-      "type": "Home\nEvent Calendar\nCredit Research\nRisk & Analytics\nFAQ\nCon",
-      "date": "2026年12月10日 (木)",
-      "time": "1:00 PM - 5:15 PM",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/jp/evt-646-ip-map31117-26-sg-ug-tk"
-    },
-    {
-      "name": "Japan in Focus",
-      "type": "Home\nEvent Calendar\nCredit Research\nRisk & Analytics\nFAQ\nCon",
-      "date": "2026年12月10日 (木)",
-      "time": "1:00 PM - 5:15 PM",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/japan-in-focus"
-    },
-    {
-      "name": "The new automotive competitive landscape: China’s rise and the global response",
-      "type": "Webinar\nThe new automotive competitive landscape: China’s ri",
-      "date": "December 10, 2026",
-      "time": "10:00 AM EST",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/2026-mie26540-global-autos-market-update"
-    },
-    {
-      "name": "Can you trust your bank’s AI?",
-      "type": "Webinar\nCan you trust your bank’s AI?\nA framework for AI gov",
-      "date": "December 10",
-      "time": "12:00 EST",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/evt-633_ai_governance"
-    },
-    {
-      "name": "Swiss Breakfast – Q4 2026",
-      "type": "Webinar\nSwiss Breakfast – Q4 2026\nschedule\nFriday, 11 Decemb",
-      "date": "11 December 2026",
-      "time": "10:00 AM CET",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/2026-mie26353-swiss-breakfast-q4"
-    },
-    {
       "name": "GPS for Property Prices: The Math and Results of Moody’s CREPX",
       "type": "Virtual Event\nGPS for Property Prices: The Math and Results ",
       "date": "This on demand webinar will be available starting December 15th at",
@@ -165,6 +111,24 @@
       "url": "https://events.moodys.com/2027-miu29360-global-clo-outlook"
     },
     {
+      "name": "2027 Digital Assets Outlook",
+      "type": "Webinar\n2027 Digital Assets Outlook\nCredit in Motion\nschedul",
+      "date": "January 12, 2027",
+      "time": "09:00 EST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2027-mie29371-digital-assets-outlook"
+    },
+    {
+      "name": "Moody’s au Rendez-vous | T1 2027",
+      "type": "Webinar\nMoody’s au Rendez-vous | T1 2027\nFrance : perspectiv",
+      "date": "Jeudi 14 janvier 2027",
+      "time": "14:00 CET",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2027-mie29631-moodys-au-rendez-vous"
+    },
+    {
       "name": "Corporate Finance",
       "type": "live_tv\nVIRTUAL",
       "date": "",
@@ -175,7 +139,7 @@
     },
     {
       "name": "Credit Market Dynamics",
-      "type": "event_seat\nIN PERSON",
+      "type": "live_tv\nVIRTUAL",
       "date": "",
       "time": "",
       "location": "",
