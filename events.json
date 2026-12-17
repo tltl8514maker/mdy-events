@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-15T03:22:53.632Z",
-  "totalEvents": 50,
+  "scrapedAt": "2026-12-17T14:08:25.311Z",
+  "totalEvents": 48,
   "events": [
     {
       "name": "Calendar",
@@ -84,24 +84,6 @@
       "url": "https://events.moodys.com/outlooks-2027"
     },
     {
-      "name": "GPS for Property Prices: The Math and Results of Moody’s CREPX",
-      "type": "Virtual Event\nGPS for Property Prices: The Math and Results ",
-      "date": "This on demand webinar will be available starting December 15th at",
-      "time": "",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/evt_644_odwbn_mau31109_26_ma_bg_gps_for_property_prices_the_math_and_results_of_moodys_crepx"
-    },
-    {
-      "name": "Economics in Focus",
-      "type": "Moodys.com\nMoody's Analytics\nEvent Calendar\nFAQ\nContact us\nE",
-      "date": "THIS ON DEMAND WEBINAR WILL BE AVAILABLE STARTING DECEMBER 15TH AT",
-      "time": "",
-      "location": "",
-      "description": "Tune in for Moody’s events across sustainable finance, physical and transition risks. The insight you need to make better decisions.",
-      "url": "https://events.moodys.com/economics-in-focus"
-    },
-    {
       "name": "2027 Global CLO Outlook",
       "type": "Webinar\n2027 Global CLO Outlook\nLate-cycle stresses and toug",
       "date": "January 11, 2027",
@@ -127,6 +109,15 @@
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/2027-mie29631-moodys-au-rendez-vous"
+    },
+    {
+      "name": "2027 Public Finance Outlook",
+      "type": "Webinar\n2027 Public Finance Outlook\nAfter the election: Key ",
+      "date": "January 14, 2027",
+      "time": "3:00 PM - 4:00 PM EST",
+      "location": "",
+      "description": "",
+      "url": "https://events.moodys.com/2027-miu29374-after-the-vote"
     },
     {
       "name": "Corporate Finance",
@@ -442,15 +433,6 @@
       "location": "",
       "description": "",
       "url": "https://events.moodys.com/photos/moodys-events-hub-footer-photostream/4qe91npyg1"
-    },
-    {
-      "name": "Confirm cancellation",
-      "type": "",
-      "date": "",
-      "time": "",
-      "location": "",
-      "description": "",
-      "url": "https://events.moodys.com/sign-up?on_auth_redirect_to=https://events.moodys.com"
     }
   ]
 }
